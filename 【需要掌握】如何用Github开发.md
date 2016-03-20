@@ -22,7 +22,7 @@
 所以：1、写代码之前最好先 fetch 一下，2、最好不要修改别人负责的文件，3、做小的 pull，使开发周期小而频繁。
 
 7. Pull Request 
-打开 https://github.com/yourname/Skin ，提交一个Pull Request
+打开 https://github.com/yourname/ife-baidu-exceted-stage1 ，提交一个Pull Request
 
 ## 注意
 
